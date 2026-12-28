@@ -1,82 +1,104 @@
+:root {
+  --text: #111;
+  --muted: #555;
+  --border: #ddd;
+  --link: #0057b8;
+  --max: 680px;
+}
+
+* { box-sizing: border-box; }
+
 /* Base layout */
 body {
   margin: 0;
-  font-family: 'EB Garamond', Georgia, serif;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 1.05rem;
   background: #fff;
-  color: #111;
+  color: var(--text);
   line-height: 1.7;
 }
 
 main {
-  max-width: 720px;
+  max-width: var(--max);
   margin: 0 auto;
-  padding: 60px 30px;
-  text-align: left;
+  padding: 60px 24px;
 }
+
+section { margin: 0 0 2.5rem; }
 
 /* Typography */
 h1 {
   text-transform: lowercase;
-  font-weight: normal;
+  font-weight: 400;
   font-size: clamp(2rem, 5vw, 2.5rem);
-  margin-bottom: 0.5rem;
+  margin: 0 0 0.35rem;
 }
 
 h2 {
-  font-weight: normal;
-  font-size: clamp(1rem, 2.5vw, 1.2rem);
-  margin: 0 0 30px;
-  color: #444;
-}
-
-p {
-  font-size: 1.05rem;
-  margin-bottom: 1.5rem;
-  max-width: 65ch;
-}
-
-/* Navigation */
-nav {
-  margin: 2rem 0;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid #ddd;
+  margin: 0 0 0.75rem;
+  font-weight: 400;
+  font-size: 1.1rem;
   text-transform: uppercase;
-  font-size: 0.9rem;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.4px;
+  color: var(--muted);
 }
 
-nav a {
-  margin-right: 16px;
+strong { font-weight: 600; }
+
+p { margin: 0 0 1.5rem; }
+
+.tagline {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
 }
 
 /* Links */
 a {
-  color: #0057b8;
+  color: var(--link);
   text-decoration: none;
   border-bottom: 1px dotted transparent;
   transition: border-color 0.2s ease;
 }
 
-a:hover {
-  border-bottom-color: currentColor;
+a:hover { border-bottom-color: currentColor; }
+
+/* Navigation */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin: 1.5rem 0 2rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
 }
 
-/* Bio section */
-.bio p {
-  margin-bottom: 1.5rem;
+/* Lists */
+.list {
+  margin: 0;
+  padding-left: 1.1rem;
 }
+
+.list li { margin: 0.55rem 0; }
 
 /* Footer */
 footer {
+  margin-top: 3rem;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
   text-align: center;
   font-size: 0.9rem;
-  color: #888;
-  margin-top: 4rem;
-  padding: 20px 0;
+  color: #707070;
 }
 
-/* Resume section (hidden by default) */
-#resume {
-  display: none;
-  padding: 1rem;
+.visually-hidden {
+  position: absolute;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
 }

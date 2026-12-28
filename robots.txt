@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /infra
-Disallow: /resume
+Allow: /
 
 Sitemap: https://katerinaioannides.com/sitemap.xml
