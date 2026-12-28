@@ -1,3 +1,5 @@
 User-agent: *
 Disallow: /infra
 Disallow: /resume
+
+Sitemap: https://katerinaioannides.com/sitemap.xml
